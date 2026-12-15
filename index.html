@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTP-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Latihan 2 Fahdina</title>
+        <style>
+            *, *::before, *::after {
+                box-sizing: border-box;
+            }
+            body {
+                margin: 0;
+                font-family: sans-serif;
+            }
+            header, footer {
+                padding: 16px;
+                background-color: #f1f5f9;
+                text-align: center;
+            }
+            main {
+                padding: 16px;
+            }
+            /* 1 kolom di HP*/
+            .cards {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+            /* 3 kolom di layar >= 768px tablet/desktop*/
+            @media (min-width: 768px) {
+                .cards {
+                    grid-template-columns: repeat(3, 1fr);
+                } 
+            }
+            .card {
+                    padding: 16px;
+                    border: 1px solid #cbd5e1;
+                    border-radius: 8px;
+                }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Header Latihan 2</h1>
+        </header>
+        <main>
+            <section class="cards">
+                <article class="card">Kartu 1</article>
+                <article class="card">Kartu 2</article>
+                <article class="card">Kartu 3</article>
+                <article class="card">Kartu 4</article>
+                <article class="card">Kartu 5</article>
+                <article class="card">Kartu 6</article>
+                
+            </section>
+        </main>
+        <footer>
+            <p>Footer Latihan 2</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
