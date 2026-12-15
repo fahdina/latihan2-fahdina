@@ -48,7 +48,9 @@ function groupByAge(users: User[]): GroupedUsers {
         return data;
     }
 
-    getApiUsers().then((users) => {
+    getApiUsers()
+    .then((users) => {
         console.log("Hasil latihan 4 (jumlah user):", users.length);
         console.log("User pertama dari API:", users[0]);
-    });
+    })
+    .catch((err) => console.error("Gagal mengambil data:", err));
